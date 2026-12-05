@@ -1,6 +1,6 @@
 # Política de privacidad de PcLigApp
 
-Última actualización: 22 de noviembre de 2026
+Última actualización: 3 de diciembre de 2026
 
 PcLigApp es una app no oficial para jugar a PcLiga (pcliga.com) desde el
 móvil. La hace un manager para los managers y no tiene relación con los
@@ -52,6 +52,13 @@ La app no hace copias de seguridad de estos datos en la nube.
 La app no guarda tu contraseña. Si quieres, puede recordarla el gestor de
 contraseñas de tu teléfono (el de Google, Samsung Pass…), según cómo lo
 tengas configurado.
+
+## Valorar la app
+
+Si instalaste la app desde Google Play, de vez en cuando puede aparecer la
+ventana de Google Play para valorarla. Esa ventana es de Google Play: la
+nota y el comentario que escribas los recoge Google, según su propia
+política, y la app no los ve. Puedes cerrarla sin valorar.
 
 ## Borrar los datos
 
